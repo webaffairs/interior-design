@@ -1,0 +1,761 @@
+{
+  "release": "Polished prototype",
+  "scope": "Existing HTML/CSS/JS architecture and all six pages retained. No artwork, content, or configured conversion endpoints removed.",
+  "responsive_browser_matrix": {
+    "mode": "Chromium, prefers-reduced-motion: reduce; external fonts blocked",
+    "widths": [
+      320,
+      375,
+      390,
+      768,
+      1024,
+      1440,
+      2560
+    ],
+    "route_results": [
+      [
+        320,
+        "index",
+        {
+          "width": 320,
+          "body": 320,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        320,
+        "about",
+        {
+          "width": 320,
+          "body": 320,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        320,
+        "services",
+        {
+          "width": 320,
+          "body": 320,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        320,
+        "portfolio",
+        {
+          "width": 320,
+          "body": 320,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        320,
+        "contact",
+        {
+          "width": 320,
+          "body": 320,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        320,
+        "404",
+        {
+          "width": 320,
+          "body": 320,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        375,
+        "index",
+        {
+          "width": 375,
+          "body": 375,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        375,
+        "about",
+        {
+          "width": 375,
+          "body": 375,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        375,
+        "services",
+        {
+          "width": 375,
+          "body": 375,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        375,
+        "portfolio",
+        {
+          "width": 375,
+          "body": 375,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        375,
+        "contact",
+        {
+          "width": 375,
+          "body": 375,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        375,
+        "404",
+        {
+          "width": 375,
+          "body": 375,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        390,
+        "index",
+        {
+          "width": 390,
+          "body": 390,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        390,
+        "about",
+        {
+          "width": 390,
+          "body": 390,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        390,
+        "services",
+        {
+          "width": 390,
+          "body": 390,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        390,
+        "portfolio",
+        {
+          "width": 390,
+          "body": 390,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        390,
+        "contact",
+        {
+          "width": 390,
+          "body": 390,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        390,
+        "404",
+        {
+          "width": 390,
+          "body": 390,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        768,
+        "index",
+        {
+          "width": 768,
+          "body": 768,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        768,
+        "about",
+        {
+          "width": 768,
+          "body": 768,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        768,
+        "services",
+        {
+          "width": 768,
+          "body": 768,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        768,
+        "portfolio",
+        {
+          "width": 768,
+          "body": 768,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        768,
+        "contact",
+        {
+          "width": 768,
+          "body": 768,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        768,
+        "404",
+        {
+          "width": 768,
+          "body": 768,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1024,
+        "index",
+        {
+          "width": 1024,
+          "body": 1024,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1024,
+        "about",
+        {
+          "width": 1024,
+          "body": 1024,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1024,
+        "services",
+        {
+          "width": 1024,
+          "body": 1024,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1024,
+        "portfolio",
+        {
+          "width": 1024,
+          "body": 1024,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1024,
+        "contact",
+        {
+          "width": 1024,
+          "body": 1024,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1024,
+        "404",
+        {
+          "width": 1024,
+          "body": 1024,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1440,
+        "index",
+        {
+          "width": 1440,
+          "body": 1440,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1440,
+        "about",
+        {
+          "width": 1440,
+          "body": 1440,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1440,
+        "services",
+        {
+          "width": 1440,
+          "body": 1440,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1440,
+        "portfolio",
+        {
+          "width": 1440,
+          "body": 1440,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1440,
+        "contact",
+        {
+          "width": 1440,
+          "body": 1440,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        1440,
+        "404",
+        {
+          "width": 1440,
+          "body": 1440,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        2560,
+        "index",
+        {
+          "width": 2560,
+          "body": 2560,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        2560,
+        "about",
+        {
+          "width": 2560,
+          "body": 2560,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        2560,
+        "services",
+        {
+          "width": 2560,
+          "body": 2560,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        2560,
+        "portfolio",
+        {
+          "width": 2560,
+          "body": 2560,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        2560,
+        "contact",
+        {
+          "width": 2560,
+          "body": 2560,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ],
+      [
+        2560,
+        "404",
+        {
+          "width": 2560,
+          "body": 2560,
+          "h1": 1,
+          "broken": [],
+          "overflow": []
+        }
+      ]
+    ],
+    "page_errors": []
+  },
+  "normal_motion_final": {
+    "transitions": [
+      [
+        "about",
+        [
+          true,
+          "transition active",
+          1
+        ],
+        true,
+        "transition active out",
+        true
+      ],
+      [
+        "services",
+        [
+          true,
+          "transition active",
+          6
+        ],
+        true,
+        "transition active out",
+        true
+      ],
+      [
+        "portfolio",
+        [
+          true,
+          "transition active",
+          1
+        ],
+        true,
+        "transition active out",
+        true
+      ],
+      [
+        "contact",
+        [
+          true,
+          "transition active",
+          1
+        ],
+        true,
+        "transition active out",
+        true
+      ],
+      [
+        "index",
+        [
+          true,
+          "transition active",
+          1
+        ],
+        true,
+        "transition active out",
+        true
+      ]
+    ],
+    "cabinet_card_view": [
+      110,
+      756,
+      900
+    ],
+    "footer": [
+      true,
+      true,
+      14363,
+      14363
+    ],
+    "form_review": true,
+    "gallery_dialog": true,
+    "errors": []
+  },
+  "normal_motion_interaction_checks_before_last_minor_polish": {
+    "table": [
+      [
+        "budget",
+        946,
+        212
+      ],
+      [
+        "taste",
+        111,
+        467
+      ],
+      [
+        "space",
+        923,
+        522
+      ]
+    ],
+    "table_complete": true,
+    "desktop_faq": "No. You can also ask about a single item, such as a kitchen, wardrobes or a false ceiling.",
+    "cursor": "none",
+    "deep_link": 1,
+    "cabinet_all": true,
+    "cabinet_escape": true,
+    "walk": [
+      20,
+      370,
+      390
+    ],
+    "mobile_faq": 1,
+    "mobile_faq_close": 0,
+    "menu_open": true,
+    "menu_close": true,
+    "mobile_cabinet": [
+      33,
+      357,
+      390
+    ],
+    "mobile_cabinet_closed": true,
+    "errors": []
+  },
+  "static_checks": {
+    "missing_local_references": [],
+    "javascript_syntax": "passed all five JS files"
+  },
+  "visual_checks": [
+    "Desktop brief-table screenshot: budget upper right, swatch lower left, plan lower right; center target visible.",
+    "390px walkthrough screenshot: full cutaway within 20–370px on a 390px viewport.",
+    "Desktop cabinet screenshot: service paper card overlays cabinet rather than participating in grid; final lower-row card rect 110–756px in 900px viewport.",
+    "Desktop footer screenshot: full wordmark and copyright within document bounds."
+  ],
+  "limitations": [
+    "Actual online Google Fonts rendering was not verified; external requests were intentionally blocked in automated runs.",
+    "No live WhatsApp or email submission was attempted; existing configuration remains incomplete.",
+    "Chromium only; not a Safari/Firefox or real-device test. Responsive matrix checks document and unclipped element bounds; intentional overflow inside horizontal galleries and clipped decorative scenes is retained.",
+    "Route entry/exit activity and clearance were checked in the browser. Continuous animation frames, every possible rapid-input combination, slow/failing navigation, and all device/browser timing conditions were not exhaustively measured; absolute zero visual snaps cannot be certified.",
+    "The 12-second incoming readiness cap and 20-second outgoing failure recovery are deliberate fail-open safeguards. Reduced motion skips decorative transitions. Native cursor remains for text entry, dialogs, non-mouse input and fallback.",
+    "The original blueprint approximations and owner configuration requirements still apply."
+  ],
+  "prototype_qa": {
+    "source": "All 14 text documents in aarav_home_interiors_creative_blueprint (1).zip were read; no image assets were in that ZIP.",
+    "routes": [
+      "index.html",
+      "about.html",
+      "services.html",
+      "portfolio.html",
+      "contact.html",
+      "404.html"
+    ],
+    "test_results": {
+      "routes": [
+        [
+          "index",
+          1440,
+          1440,
+          1,
+          []
+        ],
+        [
+          "about",
+          1440,
+          1440,
+          1,
+          []
+        ],
+        [
+          "services",
+          1440,
+          1440,
+          1,
+          []
+        ],
+        [
+          "portfolio",
+          1440,
+          1440,
+          1,
+          []
+        ],
+        [
+          "contact",
+          1440,
+          1440,
+          1,
+          []
+        ],
+        [
+          "404",
+          1440,
+          1440,
+          1,
+          []
+        ],
+        [
+          "index",
+          900,
+          900,
+          1,
+          []
+        ],
+        [
+          "about",
+          900,
+          900,
+          1,
+          []
+        ],
+        [
+          "services",
+          900,
+          900,
+          1,
+          []
+        ],
+        [
+          "portfolio",
+          900,
+          900,
+          1,
+          []
+        ],
+        [
+          "contact",
+          900,
+          900,
+          1,
+          []
+        ],
+        [
+          "404",
+          900,
+          900,
+          1,
+          []
+        ],
+        [
+          "index",
+          390,
+          390,
+          1,
+          []
+        ],
+        [
+          "about",
+          390,
+          390,
+          1,
+          []
+        ],
+        [
+          "services",
+          390,
+          390,
+          1,
+          []
+        ],
+        [
+          "portfolio",
+          390,
+          390,
+          1,
+          []
+        ],
+        [
+          "contact",
+          390,
+          390,
+          1,
+          []
+        ],
+        [
+          "404",
+          390,
+          390,
+          1,
+          []
+        ]
+      ],
+      "pageerrors": [],
+      "interactions": "passed",
+      "normal_motion": "skip intro, pinned walkthrough, route transition, cabinet passed"
+    },
+    "static_check": {
+      "local_reference_issues": [],
+      "javascript_syntax": "passed"
+    }
+  }
+}
